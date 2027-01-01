@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Static Site CI/CD Demo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      padding: 2rem;
+    }
+    .card {
+      max-width: 560px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: #2563eb;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.75rem; }
+    p { color: #cbd5e1; line-height: 1.6; margin-bottom: 1.25rem; }
+    .meta { font-size: 0.9rem; color: #94a3b8; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Version: v1.0</span>
+    <h1>Static Website CI/CD on AWS</h1>
+    <p>Automatically deployed from GitHub to Amazon S3 and served globally over HTTPS via Amazon CloudFront.</p>
+    <div class="meta">Stack: GitHub Actions &bull; Amazon S3 (Versioned) &bull; CloudFront (OAC)</div>
+  </main>
+</body>
+</html>
